@@ -18,6 +18,7 @@ Este repositório reúne projetos acadêmicos, autorais e de estudo voltados à 
 - [`04-automacao-qa`](./04-automacao-qa) — scripts em Python e PowerShell para apoio à execução, organização e validação de testes.
 - [`05-visual-qa`](./05-visual-qa) — responsividade, usabilidade, acessibilidade, interface e padronização visual.
 - [`06-qa-seguranca-defensiva`](./06-qa-seguranca-defensiva) — HTTPS, autenticação, permissões, logs, exposição de dados e boas práticas defensivas.
+- [`07-qa-diff`](./07-qa-diff) — ferramenta de linha de comando em Rust puro para comparar execuções de testes, identificar regressões e sinalizar perda de cobertura.
 
 ## Competências demonstradas
 
