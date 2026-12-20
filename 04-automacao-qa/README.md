@@ -29,6 +29,12 @@ Demonstrar scripts simples para apoiar rotinas de QA, validação de links, chec
 - `organizar_evidencias.ps1`  
   Cria estrutura padronizada de evidências por data e tipo de teste.
 
+## Guia prático
+
+[Como validar links com Python e gerar um relatório de QA](https://sid.dev.br/artigos/validar-links-com-python/)
+
+Execute `validar_links_site.py`, salve o resultado em Markdown e confira se cada link leva à página esperada, mesmo quando há redirecionamento.
+
 ## Competências demonstradas
 
 - Automação básica para QA

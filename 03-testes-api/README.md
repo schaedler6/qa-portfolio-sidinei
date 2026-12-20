@@ -30,6 +30,12 @@ https://jsonplaceholder.typicode.com
 - `postman/collection-jsonplaceholder.postman_collection.json`
 - `postman/environment-jsonplaceholder.postman_environment.json`
 
+## Guia prático
+
+[Testes de API com Postman e JSONPlaceholder](https://sid.dev.br/artigos/testes-de-api-com-postman/)
+
+Reproduza o caso `API-001` e acrescente uma verificação do campo `id` para detectar quando a API devolve o post errado com status `200`.
+
 ## Competências demonstradas
 
 - Testes de API
