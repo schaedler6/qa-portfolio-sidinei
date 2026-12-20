@@ -6,7 +6,7 @@ export readrun, summarize, report, main
 function readrun(io::IO)
     run = Dict{String,Symbol}()
     for (n, raw) in enumerate(eachline(io))
-        line = n == 1 ? replace(raw, r"^\x{FEFF}" => "") : raw
+        line = n == 1 && startswith(raw, "\ufeff") ? chop(raw; head=1, tail=0) : raw
         isempty(strip(line)) && continue
         fields = split(line, '\t'; keepempty=true)
         length(fields) == 2 || throw(ArgumentError("linha $n: use ID<TAB>resultado"))

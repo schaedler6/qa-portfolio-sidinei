@@ -19,6 +19,7 @@ Este repositório reúne projetos acadêmicos, autorais e de estudo voltados à 
 - [`05-visual-qa`](./05-visual-qa) — responsividade, usabilidade, acessibilidade, interface e padronização visual.
 - [`06-qa-seguranca-defensiva`](./06-qa-seguranca-defensiva) — HTTPS, autenticação, permissões, logs, exposição de dados e boas práticas defensivas.
 - [`07-qa-diff`](./07-qa-diff) — ferramenta de linha de comando em Rust puro para comparar execuções de testes, identificar regressões e sinalizar perda de cobertura.
+- [`08-qa-stability`](./08-qa-stability) — análise de séries de resultados em Julia para identificar oscilações, regressões e lacunas de cobertura nos mesmos arquivos TSV do QA Diff.
 
 ## Competências demonstradas
 
