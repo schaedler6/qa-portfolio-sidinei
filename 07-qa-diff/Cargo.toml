@@ -1,0 +1,8 @@
+[package]
+name = "qa-diff"
+version = "0.1.0"
+edition = "2021"
+description = "Compara resultados de testes e detecta regressões em pipelines de QA"
+publish = false
+
+[dependencies]

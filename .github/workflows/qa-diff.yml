@@ -1,0 +1,33 @@
+name: QA Diff Rust
+on:
+  push:
+    paths:
+      - '07-qa-diff/**'
+      - '.github/workflows/qa-diff.yml'
+  pull_request:
+    paths:
+      - '07-qa-diff/**'
+      - '.github/workflows/qa-diff.yml'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: 07-qa-diff
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: cargo test --locked --offline
+      - run: cargo clippy --locked --offline --all-targets -- -D warnings
+      - run: cargo build --release --locked --offline
+      - name: Validar relatório e código de saída
+        run: |
+          status=0
+          ./target/release/qa-diff examples/antes.tsv examples/depois.tsv > report.txt || status=$?
+          cat report.txt
+          test "$status" -eq 1
+          grep -Fx 'Casos: 4 -> 4 | Alertas: 3 | Falhas atuais: 1' report.txt
