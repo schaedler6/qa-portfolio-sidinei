@@ -57,3 +57,5 @@ julia --project=. bin/qa-stability.jl ../07-qa-diff/examples/antes.tsv ../07-qa-
 O [fluxo do GitHub Actions](../.github/workflows/qa-stability.yml) executa os testes, lê os exemplos do projeto Rust e verifica o código de saída e a taxa do caso API-001. O processamento é local. A instalação inicial de Julia no executor do GitHub requer conexão.
 
 [Código da análise](src/QAStability.jl) · [Testes](test/runtests.jl) · [Portfólio de Sidinei Schaedler](https://sid.dev.br/#qa)
+
+[Como comparar execuções de testes com Rust e Julia](https://sid.dev.br/artigos/testes-de-regressao-rust-julia/)

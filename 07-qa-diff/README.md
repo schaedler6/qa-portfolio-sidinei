@@ -59,3 +59,5 @@ Um teste novo com `SKIP` é informado sem alerta. Um teste que continua com `SKI
 - [GitHub Actions](../.github/workflows/qa-diff.yml) para testes, Clippy e compilação em modo release.
 
 [Portfólio de QA de Sidinei Schaedler](https://sid.dev.br/#qa)
+
+[Como comparar execuções de testes com Rust e Julia](https://sid.dev.br/artigos/testes-de-regressao-rust-julia/)

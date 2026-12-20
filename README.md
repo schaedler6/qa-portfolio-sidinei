@@ -21,6 +21,19 @@ Este repositório reúne projetos acadêmicos, autorais e de estudo voltados à 
 - [`07-qa-diff`](./07-qa-diff) — ferramenta de linha de comando em Rust puro para comparar execuções de testes, identificar regressões e sinalizar perda de cobertura.
 - [`08-qa-stability`](./08-qa-stability) — análise de séries de resultados em Julia para identificar oscilações, regressões e lacunas de cobertura nos mesmos arquivos TSV do QA Diff.
 
+## Como combinar Rust e Julia
+
+O QA Diff compara duas execuções. O QA Stability acompanha o histórico e identifica oscilações. Para reproduzir o exemplo, execute os comandos abaixo na raiz deste repositório com Rust e Julia instalados.
+
+```sh
+cargo run --offline --locked --manifest-path 07-qa-diff/Cargo.toml -- 08-qa-stability/examples/01.tsv 08-qa-stability/examples/02.tsv
+julia --project=08-qa-stability 08-qa-stability/bin/qa-stability.jl 08-qa-stability/examples/01.tsv 08-qa-stability/examples/02.tsv 08-qa-stability/examples/03.tsv
+```
+
+O primeiro comando retorna `1` de propósito. O caso `API-001` passou a falhar. O segundo comando inclui a terceira execução e mostra que o mesmo teste voltou a passar.
+
+[Como comparar execuções de testes com Rust e Julia](https://sid.dev.br/artigos/testes-de-regressao-rust-julia/)
+
 ## Competências demonstradas
 
 - Planejamento e execução de testes manuais
@@ -30,6 +43,7 @@ Este repositório reúne projetos acadêmicos, autorais e de estudo voltados à 
 - Testes de API e validação de respostas
 - Automação de rotinas de apoio ao QA
 - Visual QA e acessibilidade
+- Análise de regressões em Rust e estabilidade de testes em Julia
 - Organização de documentação técnica com Git e GitHub
 
 ## Sobre mim
