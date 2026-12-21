@@ -4,7 +4,7 @@ Portfólio de estudos e práticas em **Quality Assurance**, testes de software, 
 
 ## Posicionamento profissional
 
-**QA Júnior em formação | Testes Manuais e de API | Automação com Python e PowerShell | ADS Feevale**
+**QA Júnior em formação | Testes Manuais e de API | Automação com Python e PowerShell**
 
 ## Objetivo
 
@@ -48,7 +48,7 @@ O primeiro comando retorna `1` de propósito. O caso `API-001` passou a falhar. 
 
 ## Sobre mim
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas na Universidade Feevale** e estou direcionando minha carreira para Quality Assurance. Busco oportunidade como **QA Júnior**, estágio em tecnologia ou suporte técnico com foco em qualidade.
+Estou de mudança para **Palhoça (SC)**. Busco oportunidades em QA Júnior e suporte de aplicações em Palhoça, São José, na Grande Florianópolis ou em trabalho remoto.
 
 ## Links
 
