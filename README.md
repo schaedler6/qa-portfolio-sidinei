@@ -48,7 +48,7 @@ O primeiro comando retorna `1` de propósito. O caso `API-001` passou a falhar. 
 
 ## Sobre mim
 
-Estou de mudança para **Palhoça (SC)**. Busco oportunidades em QA Júnior e suporte de aplicações em Palhoça, São José, na Grande Florianópolis ou em trabalho remoto.
+Moro em **Palhoça (SC)**. Busco oportunidades em QA Júnior e suporte de aplicações em Palhoça, São José, na Grande Florianópolis ou em trabalho remoto.
 
 ## Links
 
